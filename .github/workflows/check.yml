@@ -6,7 +6,7 @@ permissions:
 jobs:
   parts-only:
     name: 部品だけの変更か
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 0, persist-credentials: false }
@@ -21,7 +21,7 @@ jobs:
           fi
   race:
     name: ロボットが3周走る
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
