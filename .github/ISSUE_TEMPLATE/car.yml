@@ -1,0 +1,23 @@
+name: 車を送る
+description: ゲームで作った車を、日替わりライバルとして登場させます
+title: "車: "
+body:
+  - type: input
+    id: name
+    attributes: { label: 車の名前, description: 14文字まで }
+    validations: { required: true }
+  - type: input
+    id: author
+    attributes: { label: 作者名, description: ゲーム内に出ます。本名は書かないでください（24文字まで） }
+    validations: { required: true }
+  - type: textarea
+    id: code
+    attributes: { label: 車コード, description: ゲーム右上の車ボタン →「この車のコードをコピー」で出る、NK1. から始まる文字 }
+    validations: { required: true }
+  - type: checkboxes
+    id: ok
+    attributes:
+      label: 確認
+      options:
+        - { label: 自分で作った車で、既存のキャラクターやロゴの真似ではありません, required: true }
+        - { label: MITライセンスで誰でも使えるようになることに同意します, required: true }

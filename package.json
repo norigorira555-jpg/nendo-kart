@@ -1,0 +1,13 @@
+{
+  "name": "nendo-kart",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "check": "node tools/check.mjs",
+    "drive": "node tools/build.mjs && node tools/drive.mjs",
+    "start": "node tools/build.mjs && node tools/serve.mjs"
+  },
+  "devDependencies": { "three": "0.128.0", "playwright": "1.56.1" }
+}

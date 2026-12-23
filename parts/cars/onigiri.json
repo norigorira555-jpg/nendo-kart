@@ -1,0 +1,36 @@
+{
+ "name": "おにぎり",
+ "author": "ねんどカート",
+ "parts": [
+  {
+   "shape": "egg",
+   "at": [24, 9, 42],
+   "size": [18, 8, 24],
+   "color": "white"
+  },
+  {
+   "shape": "egg",
+   "at": [24, 17, 42],
+   "size": [13, 10, 19],
+   "color": "white"
+  },
+  {
+   "shape": "egg",
+   "at": [24, 25, 42],
+   "size": [7, 8, 12],
+   "color": "white"
+  },
+  {
+   "shape": "box",
+   "at": [24, 11, 64],
+   "size": [8, 8, 3],
+   "round": 1.5,
+   "color": "black",
+   "blend": 0.6
+  }
+ ],
+ "eyes": [
+  [17, 20, 59, 2.8],
+  [31, 20, 59, 2.8]
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "name": "はなふぶき",
+ "author": "ねんどカート",
+ "sky": "#FFE1EC",
+ "ground": "#8CCB74",
+ "drop": {
+  "color": "#FF8FB8",
+  "size": 0.55,
+  "speed": 6
+ }
+}

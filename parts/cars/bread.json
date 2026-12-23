@@ -1,0 +1,37 @@
+{
+ "name": "しょくパン",
+ "author": "ねんどカート",
+ "parts": [
+  {
+   "shape": "box",
+   "at": [24, 11, 42],
+   "size": [15, 8, 26],
+   "round": 4,
+   "color": "orange"
+  },
+  {
+   "shape": "egg",
+   "at": [24, 21, 54],
+   "size": [17, 8, 14],
+   "color": "orange"
+  },
+  {
+   "shape": "egg",
+   "at": [24, 21, 28],
+   "size": [17, 8, 14],
+   "color": "orange"
+  },
+  {
+   "shape": "box",
+   "at": [24, 14, 69],
+   "size": [11, 8, 1.6],
+   "round": 1.4,
+   "color": "yellow",
+   "blend": 0.6
+  }
+ ],
+ "eyes": [
+  [18, 18, 71, 3],
+  [30, 18, 71, 3]
+ ]
+}

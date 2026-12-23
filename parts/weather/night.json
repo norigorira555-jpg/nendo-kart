@@ -1,0 +1,9 @@
+{
+ "name": "よる",
+ "author": "ねんどカート",
+ "sky": "#1E2650",
+ "ground": "#3C7A5C",
+ "light": "#BFD0FF",
+ "sun": 0.5,
+ "hemi": 0.42
+}

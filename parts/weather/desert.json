@@ -1,0 +1,8 @@
+{
+ "name": "さばく",
+ "author": "ねんどカート",
+ "sky": "#FFE2A8",
+ "ground": "#E8C078",
+ "light": "#FFF0C8",
+ "fog": [80, 240]
+}

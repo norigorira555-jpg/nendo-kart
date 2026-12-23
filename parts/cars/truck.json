@@ -1,0 +1,49 @@
+{
+ "name": "トラック",
+ "author": "ねんどカート",
+ "parts": [
+  {
+   "shape": "box",
+   "at": [24, 8, 42],
+   "size": [15, 5, 36],
+   "round": 3,
+   "color": "gray"
+  },
+  {
+   "shape": "box",
+   "at": [24, 18, 62],
+   "size": [14, 12, 13],
+   "round": 4,
+   "color": "white"
+  },
+  {
+   "shape": "box",
+   "at": [24, 22, 75],
+   "size": [11, 4, 1.6],
+   "round": 1.5,
+   "color": "blue",
+   "blend": 0.6
+  },
+  {
+   "shape": "box",
+   "at": [37, 15, 26],
+   "size": [1.8, 6, 21],
+   "round": 1.5,
+   "color": "white",
+   "mirror": true
+  },
+  {
+   "shape": "box",
+   "at": [24, 15, 6],
+   "size": [14, 6, 1.8],
+   "round": 1.5,
+   "color": "white"
+  },
+  {
+   "shape": "egg",
+   "at": [24, 17, 26],
+   "size": [9, 7, 14],
+   "color": "green"
+  }
+ ]
+}

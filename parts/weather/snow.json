@@ -1,0 +1,12 @@
+{
+ "name": "ゆき",
+ "author": "ねんどカート",
+ "sky": "#DCE8F2",
+ "ground": "#F4F7FB",
+ "grip": 0.8,
+ "drop": {
+  "color": "#FFFFFF",
+  "size": 0.5,
+  "speed": 9
+ }
+}

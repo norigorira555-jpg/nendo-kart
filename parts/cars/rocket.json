@@ -1,0 +1,40 @@
+{
+ "name": "ロケット",
+ "author": "ねんどカート",
+ "parts": [
+  {
+   "shape": "egg",
+   "at": [24, 13, 46],
+   "size": [10, 10, 34],
+   "color": "white"
+  },
+  {
+   "shape": "egg",
+   "at": [24, 13, 74],
+   "size": [7, 7, 8],
+   "color": "red"
+  },
+  {
+   "shape": "box",
+   "at": [36, 12, 14],
+   "size": [8, 1.8, 9],
+   "round": 1.5,
+   "color": "red",
+   "mirror": true
+  },
+  {
+   "shape": "box",
+   "at": [24, 23, 14],
+   "size": [1.8, 9, 8],
+   "round": 1.5,
+   "color": "red"
+  },
+  {
+   "shape": "egg",
+   "at": [24, 21, 50],
+   "size": [5, 4, 7],
+   "color": "blue",
+   "blend": 0.8
+  }
+ ]
+}

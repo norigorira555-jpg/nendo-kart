@@ -1,0 +1,42 @@
+{
+ "name": "あひる",
+ "author": "ねんどカート",
+ "parts": [
+  {
+   "shape": "egg",
+   "at": [24, 12, 38],
+   "size": [16, 10, 28],
+   "color": "yellow"
+  },
+  {
+   "shape": "egg",
+   "at": [24, 24, 58],
+   "size": [10, 10, 11],
+   "color": "yellow"
+  },
+  {
+   "shape": "egg",
+   "at": [24, 22, 71],
+   "size": [7, 2.6, 6],
+   "color": "orange",
+   "blend": 1
+  },
+  {
+   "shape": "egg",
+   "at": [24, 19, 12],
+   "size": [8, 6, 8],
+   "color": "yellow"
+  },
+  {
+   "shape": "egg",
+   "at": [39, 14, 36],
+   "size": [4, 6, 13],
+   "color": "white",
+   "mirror": true
+  }
+ ],
+ "eyes": [
+  [17, 28, 65, 2.8],
+  [31, 28, 65, 2.8]
+ ]
+}

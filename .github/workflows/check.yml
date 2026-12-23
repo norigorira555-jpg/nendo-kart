@@ -1,0 +1,34 @@
+name: 部品の検査
+on:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  parts-only:
+    name: 部品だけの変更か
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0, persist-credentials: false }
+      - name: parts/ の外が変わっていないか見る
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          WHO: ${{ github.event.pull_request.author_association }}
+        run: |
+          out=$(git diff --name-only "$BASE"...HEAD | grep -v '^parts/[a-z]*/[a-z0-9-]*\.json$' || true)
+          if [ -n "$out" ] && [ "$WHO" != "OWNER" ]; then
+            echo "parts/ 以外の変更があります。管理者が中身を確認します。"; echo "$out"; exit 1
+          fi
+  race:
+    name: ロボットが3周走る
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci --ignore-scripts
+      - run: npm run check
+      - run: npx playwright install --with-deps chromium
+      - run: npm run drive

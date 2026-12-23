@@ -1,0 +1,14 @@
+{
+ "name": "あめ",
+ "author": "ねんどカート",
+ "sky": "#8FA3B5",
+ "ground": "#5FA262",
+ "sun": 0.55,
+ "hemi": 0.7,
+ "grip": 0.85,
+ "drop": {
+  "color": "#D8ECFF",
+  "size": 0.3,
+  "speed": 48
+ }
+}
