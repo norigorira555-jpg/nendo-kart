@@ -87,7 +87,7 @@ svg{display:block;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:
 .sheet button:not(.main){background:#F3E4C6}
 #rank{font-size:44px;text-align:center}
 #res{margin:0;text-align:center;line-height:1.7}
-#robos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.sheet #robos button{background:var(--y);padding:6px 2px;font-size:15px;line-height:1.35}#robos:empty,#gar:empty{display:none}#gar{display:grid;grid-template-columns:1fr 1fr;gap:12px 10px}#gar button{font-size:14px;padding:6px}
+#robos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 8px}.sheet #robos button{background:var(--y);padding:6px 2px;font-size:15px;line-height:1.35}#robos:empty,#gar:empty{display:none}#gar{display:grid;grid-template-columns:1fr 1fr;gap:12px 10px}#gar button{font-size:14px;padding:6px}
 #presets{display:grid;grid-template-columns:1fr 1fr;gap:12px 10px}
 #presets button{min-height:56px}
 #stlb{display:grid;place-items:center;min-height:52px;border-radius:16px;background:var(--b);box-shadow:0 4px 0 #4BA5DE;cursor:pointer;text-align:center;padding:6px 12px}
@@ -433,8 +433,8 @@ function chip(){$('dd').textContent=CH?`${fmt(CH.time)} ${CH.name}`:`${md(DAY)} 
 $('who').value=mem.get('who')||'';
 if(PEND&&PEND.day===DAY)try{setGhost(openCh(PEND))}catch(e){mem.set('ch','');toast(e.message==='mark'?'コースが作り直されたため、この挑戦状は使えません':'この挑戦状は読めませんでした')}
 chip();
-/* ロボ：records.json にある、その日の3段階の走り（のんびり・本気・理論最速） */
-let ROBO=[];const RN=['のんびり','本気','理論最速'];fetch('records.json',{cache:'no-cache'}).then(q=>q.ok?q.json():{}).then(o=>{ROBO=(Array.isArray(o[DAY])?o[DAY]:[]).slice(0,3).map(splitCh).filter(q=>q&&q.mark===MARK);if(ROBO.length<3)ROBO=[];$('robos').innerHTML=ROBO.map((q,i)=>`<button data-robo="${i}">${RN[i]}<br>${fmt(q.time)}</button>`).join('')}).catch(()=>{});
+/* ロボ：records.json にある、その日の4段階の走り（のんびり・本気・達人・理論最速） */
+let ROBO=[];const RN=['のんびり','本気','達人','理論最速'];fetch('records.json',{cache:'no-cache'}).then(q=>q.ok?q.json():{}).then(o=>{ROBO=(Array.isArray(o[DAY])?o[DAY]:[]).slice(0,4).map(splitCh).filter(q=>q&&q.mark===MARK);if(ROBO.length<4)ROBO=[];$('robos').innerHTML=ROBO.map((q,i)=>`<button data-robo="${i}">${RN[i]}<br>${fmt(q.time)}</button>`).join('')}).catch(()=>{});
 /* もらった車：勝った相手の車がたまる（この端末の中だけ） */
 let garage=[];try{const g=JSON.parse(mem.get('garage')||'[]');if(Array.isArray(g))garage=g.filter(x=>x&&typeof x.n==='string'&&typeof x.c==='string').slice(-30)}catch{}
 function garageUI(){$('gar').textContent='';$('garT').hidden=!garage.length;garage.forEach((g,i)=>{const b=document.createElement('button');b.dataset.g=i;b.textContent=[...g.n].slice(0,24).join('');$('gar').append(b)})}
