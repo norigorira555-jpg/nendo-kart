@@ -22,7 +22,7 @@ async function work(){for(let day;day=queue.shift();){
     // 車：日ごとにちがう部品の車を、1〜3だけ削ったもの。性能の合計がいい削り方を選ぶ
     const cars=k.PARTS.cars.map(q=>{let best=null;for(const e of[0,1,2,3]){const c=k.fromPart(q);for(let i=0;i<c.F.length;i++)c.F[i]+=e;try{const d=k.decode(k.encode(c)),f=k.perf(d),s=2*f.bar[0]+f.bar[1]+f.bar[2];if(!best||s>best.s)best={s,d,name:q.name+'（削り'+e+'）'}}catch{}}return best}).filter(Boolean);
     const turn=Math.floor(Date.parse(day)/864e5)%cars.length,order=[...cars.slice(turn),...cars.slice(0,turn),{d:k.decode('NK1.'+car),name:'お手本の車'}]; // 部品の車でとどかない日は、お手本と同じ車を使う
-    function run(g){k.startRace();const R=k.R;let u=0,n=0;k.ctl.auto=false;
+    function run(g){k.lv=0;k.startRace();const R=k.R;let u=0,n=0;k.ctl.auto=false;
       const at=s=>{let i=Math.min(u,n0-2);while(i<n0-2&&L[i+1].s<s)i++;const a=L[i],c=L[i+1],l=Math.max(c.s-a.s,.01),f=Math.min(1.5,(s-a.s)/l),o=g.o[i/5|0];return{x:a.x+(c.x-a.x)*f+(c.z-a.z)/l*o,z:a.z+(c.z-a.z)*f-(c.x-a.x)/l*o,v:c.v}};
       while(!R.done&&n<60*70){if(n%6===0){let bd=1e9,bi=u;for(let i=u;i<Math.min(n0,u+12);i++){const e=(L[i].x-R.p.x)**2+(L[i].z-R.p.z)**2;if(e<bd){bd=e;bi=i}}u=bi;
         const s=L[u].s,q=at(s+g.a+R.v*g.b),e=wrap(Math.atan2(q.x-R.p.x,q.z-R.p.z)-R.h-wrap(R.m-R.h)*g.m),br=R.v>15&&R.v>at(s+R.v*.25).v*g.c;k.ctl.l=br||e>g.d;k.ctl.r=br||e<-g.d}k.step(1/60);n++}
